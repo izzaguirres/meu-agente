@@ -1,0 +1,5 @@
+@AGENTS.md
+@IDENTITY.md
+@SOUL.md
+@USER.md
+@MEMORY.md
