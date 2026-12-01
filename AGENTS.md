@@ -44,7 +44,7 @@ Quando a pessoa disser "pode documentar", "documenta", "fecha aí" ou algo do ti
 1. **Sessão:** crie `cerebro/10 Clientes/<Nome>/sessoes/AAAA-MM-DD-assunto.md` com o que foi pedido, o que foi feito, decisões, onde estão os arquivos e o que falta. (Projeto que não é de cliente: `cerebro/20 Projetos/<Nome>/`.)
 2. **Canon:** atualize o estado atual no `INDEX.md` do cliente.
 3. **Regras:** grave as correções que ainda não viraram regra.
-4. **Diário:** acrescente duas ou três linhas em `cerebro/50 Diário/AAAA-MM-DD.md`.
+4. **Diário:** acrescente duas ou três linhas em `cerebro/50 Diario/AAAA-MM-DD.md`.
 5. **Índice:** deixe em `MEMORY.md` uma linha por cliente ou projeto ativo, com o próximo passo.
 6. Responda com três linhas: o que ficou salvo, o que está pendente e o próximo passo.
 
@@ -55,6 +55,7 @@ Só escreva como feito o que foi feito, e como aprovado o que a pessoa aprovou.
 - Conversa longa perde qualidade, em qualquer modelo e em qualquer aplicativo. O que resolve é conversa nova com a memória em arquivo.
 - Errou a mesma coisa três vezes: pare, diga o que já tentou, documente e sugira recomeçar numa conversa limpa.
 - A memória é esta pasta. Não guarde fatos importantes só na conversa nem na memória interna do aplicativo.
+- Nome de arquivo e de pasta que você criar: sem acento e sem caractere especial, para funcionar em qualquer computador.
 - `MEMORY.md` é índice: uma linha por assunto, no máximo umas 100 linhas. O detalhe fica no arquivo apontado.
 
 ## Limites
