@@ -12,8 +12,6 @@ a confirmar
 
 ## Decisões
 
-(uma linha por decisão: AAAA-MM-DD: o que foi decidido)
-
 ## Onde estão os arquivos
 
 ## Sessões

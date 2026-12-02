@@ -8,8 +8,6 @@
 
 ## Decisões
 
-(uma linha por decisão: AAAA-MM-DD: o que foi decidido)
-
 ## Quem é
 
 - **O que faz:** a confirmar
