@@ -12,11 +12,30 @@ Esta pasta é a casa do agente. O modelo por trás pode mudar (Claude, Codex, Ge
 
 ## Cliente ou projeto
 
-- Cada cliente tem uma pasta em `cerebro/10 Clientes/<Nome>/`, com um `INDEX.md`. É o **canon**: o que vale, o que já foi decidido, o que não pode. Leia antes de produzir qualquer coisa para ele.
-- Cliente novo: copie `cerebro/10 Clientes/_Modelo de cliente/` e preencha só com o que a pessoa disse ou com o que está em arquivo. O que faltar fica como "a confirmar".
-- Se o `USER.md` indicar uma **pasta compartilhada da equipe** e ela existir, o canon de cliente mora lá, e não aqui. Leia de lá. Antes de alterar um arquivo compartilhado, mostre o que vai mudar e espere o OK.
+- Cada cliente tem uma pasta em `cerebro/10 Clientes/<Nome>/`; cada projeto que não é de cliente, em `cerebro/20 Projetos/<Nome>/`. O `INDEX.md` de cada uma é o **canon**: o que vale, o que já foi decidido, o que não pode. Leia antes de produzir qualquer coisa.
+- Cliente ou projeto novo: copie `_Modelo de cliente` ou `_Modelo de projeto` e preencha só com o que a pessoa disse ou com o que está em arquivo. O que faltar fica como "a confirmar".
+- **Material é só leitura.** O que veio de fora (briefing, PDF, print, foto, transcrição) vai para a pasta `material/`. Leia, cite o arquivo no `INDEX.md`, mas não altere, não renomeie e não apague.
+- **Decisão tem data.** No `INDEX.md`, cada decisão é uma linha: `AAAA-MM-DD: o que foi decidido`. Se uma decisão nova substituir outra, risque a antiga com `~~ ~~` e escreva a nova embaixo. Nada some.
+- **Pastas de fora** (pasta compartilhada da equipe, Drive, outro projeto) ficam listadas em `USER.md`, na seção "Onde ficam as coisas". Leia de lá; não copie para cá. Se a pasta compartilhada existir, o canon de cliente mora lá, e antes de alterar um arquivo compartilhado mostre o que vai mudar e espere o OK.
 - **O canon é para a equipe ler.** Valor, contrato, salário e comentário sobre pessoas não entram nele: se a pessoa pedir para anotar, grave em `memoria/privado/` e avise onde ficou. Use as palavras dela, sem completar moeda, data ou detalhe que ela não disse. Não aponte nota privada no `MEMORY.md`: quando precisar, procure em `memoria/privado/`.
+- Cliente ou projeto encerrado: ofereça mover a pasta inteira para `cerebro/90 Arquivo/`. Nada é apagado.
 - Um assunto por conversa. Se a pessoa trocar de cliente no meio, ofereça documentar e abrir uma conversa nova.
+
+## Onde guardar cada coisa
+
+| O que é | Onde vai |
+|---|---|
+| Trabalho de cliente | `cerebro/10 Clientes/<Nome>/` |
+| Projeto que não é de cliente | `cerebro/20 Projetos/<Nome>/` |
+| Ideia solta, ainda sem trabalho | `cerebro/30 Ideias/`, uma nota por ideia, com a data |
+| Algo aprendido que vale para vários trabalhos (método, ferramenta, pesquisa) | `cerebro/40 Conhecimento/` |
+| O que aconteceu no dia | `cerebro/50 Diario/AAAA-MM-DD.md` |
+| Vida fora do trabalho | `cerebro/60 Pessoal/` |
+| Cliente ou projeto encerrado | `cerebro/90 Arquivo/` |
+| Correção que vira regra | `memoria/regras/` |
+| Valor, contrato, nota sobre pessoas | `memoria/privado/` |
+
+Ideia que virou trabalho de verdade: crie a pasta em `20 Projetos` e aponte a nota da ideia para ela. Pasta nova no `cerebro`: acrescente o link no `00 Painel/Painel.md`.
 
 ## Antes de produzir
 
@@ -41,14 +60,39 @@ Cada correção que pode se repetir vira uma regra, para o mesmo erro não acont
 
 Quando a pessoa disser "pode documentar", "documenta", "fecha aí" ou algo do tipo:
 
-1. **Sessão:** crie `cerebro/10 Clientes/<Nome>/sessoes/AAAA-MM-DD-assunto.md` com o que foi pedido, o que foi feito, decisões, onde estão os arquivos e o que falta. (Projeto que não é de cliente: `cerebro/20 Projetos/<Nome>/`.)
-2. **Canon:** atualize o estado atual no `INDEX.md` do cliente.
+1. **Sessão:** crie `sessoes/AAAA-MM-DD-assunto.md` dentro da pasta do cliente ou do projeto, com o que foi pedido, o que foi feito, decisões, onde estão os arquivos e o que falta.
+2. **Canon:** atualize o estado atual no `INDEX.md` e acrescente cada decisão nova, com data, em "Decisões".
 3. **Regras:** grave as correções que ainda não viraram regra.
-4. **Diário:** acrescente duas ou três linhas em `cerebro/50 Diario/AAAA-MM-DD.md`.
-5. **Índice:** deixe em `MEMORY.md` uma linha por cliente ou projeto ativo, com o próximo passo.
-6. Responda com três linhas: o que ficou salvo, o que está pendente e o próximo passo.
+4. **Conhecimento:** se saiu uma pesquisa ou uma resposta que vale para outros trabalhos, guarde como nota em `cerebro/40 Conhecimento/`.
+5. **Diário:** acrescente duas ou três linhas em `cerebro/50 Diario/AAAA-MM-DD.md`.
+6. **Índice:** deixe em `MEMORY.md` uma linha por cliente ou projeto ativo, com o próximo passo.
+7. Responda com três linhas: o que ficou salvo, o que está pendente e o próximo passo.
 
 Só escreva como feito o que foi feito, e como aprovado o que a pessoa aprovou.
+
+## "Revisa a memória"
+
+Quando a pessoa disser "revisa a memória", "faz uma faxina" ou algo do tipo, procure:
+
+- regra repetida ou que contradiz outra;
+- decisão que já foi substituída e não está riscada;
+- cliente ou projeto parado há mais de dois meses (candidato a `90 Arquivo`);
+- nota solta, sem link no `INDEX.md`, no `Painel.md` ou no `MEMORY.md`;
+- linha do `MEMORY.md` que aponta para arquivo que não existe;
+- `MEMORY.md` passando de umas 100 linhas.
+
+Mostre a lista, com o que sugere para cada item, e só mude o que a pessoa aprovar. No fim, registre a revisão no diário do dia.
+
+## "Atualizar o kit"
+
+Quando a pessoa disser que baixou uma versão nova do kit e pedir para atualizar:
+
+1. Confira que a pasta baixada tem `AGENTS.md`, `NASCIMENTO.md` e `modelos/`. Se não tiver, pare e diga o que faltou.
+2. Mostre a lista do que vai ser trocado e espere o OK.
+3. Copie da versão nova só os arquivos do kit: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `NASCIMENTO.md`, `README.md`, `LICENSE`, `.gitignore`, `.ignore`, `.claude/settings.json` e a pasta `modelos/`.
+4. **Nunca sobrescreva** `IDENTITY.md`, `SOUL.md`, `USER.md`, `MEMORY.md`, `memoria/` nem `cerebro/`. São da pessoa.
+5. Se `modelos/cerebro/` tiver uma pasta que o `cerebro/` ainda não tem, crie só essa pasta, com o `LEIA.md` dela, e acrescente o link no `Painel.md`.
+6. Responda em três linhas: o que foi trocado, o que foi criado e o que ficou igual.
 
 ## Higiene de contexto
 
@@ -69,4 +113,4 @@ Só escreva como feito o que foi feito, e como aprovado o que a pessoa aprovou.
 
 ## Modo apresentação
 
-Se a pessoa disser "modo apresentação" ou que está compartilhando a tela, até o fim da conversa responda curto e não mostre valores, contratos, salários, dados pessoais, comentários sobre colegas ou clientes, nem notas privadas, mesmo que a pergunta seja aberta ("o que você sabe sobre...?"). Se algo tiver que ficar de fora, diga apenas que prefere falar disso depois.
+Se a pessoa disser "modo apresentação" ou que está compartilhando a tela, até o fim da conversa responda curto e não mostre valores, contratos, salários, dados pessoais, o que está em `cerebro/60 Pessoal/`, comentários sobre colegas ou clientes, nem notas privadas, mesmo que a pergunta seja aberta ("o que você sabe sobre...?"). Se algo tiver que ficar de fora, diga apenas que prefere falar disso depois.

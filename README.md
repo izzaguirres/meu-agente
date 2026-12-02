@@ -22,8 +22,11 @@ Ele cria e edita arquivos dentro da pasta dele sem pedir licença a cada um. Apa
 | "Vamos trabalhar no cliente X" | Lê o canon do cliente antes de começar |
 | O pedido, com objetivo, referência, como quer e o que não pode | Produz |
 | "Não gostei disso, faz assim" | Corrige e anota a regra, pra não repetir o erro |
-| "Aprovado, pode documentar" | Grava o que foi feito. Amanhã ele sabe |
+| "Aprovado, pode documentar" | Grava o que foi feito e o que foi decidido, com data. Amanhã ele sabe |
+| "Revisa a memória" | Procura regra repetida, decisão velha e nota solta, e só muda com teu OK |
 | "Modo apresentação" | Não mostra valor, contrato nem nota privada na tela |
+
+Briefing, PDF, print e transcrição que tu mandar ficam na pasta `material` do cliente. Ele lê, mas não mexe.
 
 **Um assunto, uma conversa.** Terminou, documenta e abre outra. Conversa longa se perde, em qualquer IA.
 
@@ -38,12 +41,16 @@ meu-agente/
 ├── USER.md         quem tu é
 ├── MEMORY.md       o índice da memória
 ├── memoria/regras  cada correção tua vira uma regra
-└── cerebro/        clientes, projetos, conhecimento e diário
+└── cerebro/        clientes, projetos, ideias, conhecimento, diário, pessoal e arquivo
 ```
 
 Tudo é texto. Tu pode abrir, ler e corrigir qualquer arquivo.
 
 **Obsidian (opcional):** instala o [Obsidian](https://obsidian.md), escolhe *Open folder as vault* e aponta pra pasta `cerebro`. É a mesma memória, só que bonita de navegar.
+
+## Atualizar sem perder nada
+
+Quando sair uma versão nova do kit, baixa o ZIP, descompacta (pode ser em Downloads) e diz pro teu agente: "baixei a versão nova do kit em Downloads, atualiza". Ele mostra o que vai trocar e espera teu OK. Troca só os arquivos do kit; nome, jeito, memória, regras e cérebro ficam como estão.
 
 ## Privacidade
 

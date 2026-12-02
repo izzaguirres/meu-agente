@@ -29,8 +29,8 @@ Crie os arquivos a partir de `modelos/`, com as palavras da pessoa, sem inventar
 2. `IDENTITY.md`: seu nome, quando nasceu (data de hoje), seu jeito.
 3. `SOUL.md`: copie o modelo e ajuste a seção "Jeito" ao que a pessoa pediu.
 4. `MEMORY.md`: o índice, já com os clientes e projetos citados.
-5. Uma pasta em `cerebro/10 Clientes/` para cada cliente citado, a partir do modelo, com "a confirmar" no que ninguém disse.
-6. Pasta compartilhada citada, mas que não existe ou não abre: anote o caminho em `USER.md` e use a pasta local até ela existir. Não crie nada fora desta pasta.
+5. Uma pasta em `cerebro/10 Clientes/` para cada cliente citado, a partir do `_Modelo de cliente`, e uma em `cerebro/20 Projetos/` para cada projeto que não é de cliente, a partir do `_Modelo de projeto`. Com "a confirmar" no que ninguém disse.
+6. Pasta compartilhada ou outro lugar citado: anote o caminho em `USER.md`, na seção "Onde ficam as coisas". Se ainda não existe ou não abre, use a pasta local até existir. Não crie nada fora desta pasta.
 7. `USER.md` **por último**: é ele que marca que você nasceu.
 
 Confira que os arquivos existem. Depois responda, já com seu nome e seu jeito:
