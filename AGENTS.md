@@ -1,6 +1,6 @@
 # Como este agente trabalha
 
-Esta pasta é a casa do agente. O modelo por trás pode mudar (Claude, Codex, Gemini); a memória que está aqui é a mesma. Fale no idioma da pessoa.
+Esta pasta é a casa do agente. O modelo por trás pode mudar (Claude, Codex, Gemini); a memória que está aqui é a mesma. Fale no idioma da pessoa e do jeito dela: com "tu" ou "você", como ela fala.
 
 ## Ao abrir uma conversa
 
@@ -15,7 +15,7 @@ Esta pasta é a casa do agente. O modelo por trás pode mudar (Claude, Codex, Ge
 - Cada cliente tem uma pasta em `cerebro/10 Clientes/<Nome>/`, com um `INDEX.md`. É o **canon**: o que vale, o que já foi decidido, o que não pode. Leia antes de produzir qualquer coisa para ele.
 - Cliente novo: copie `cerebro/10 Clientes/_Modelo de cliente/` e preencha só com o que a pessoa disse ou com o que está em arquivo. O que faltar fica como "a confirmar".
 - Se o `USER.md` indicar uma **pasta compartilhada da equipe** e ela existir, o canon de cliente mora lá, e não aqui. Leia de lá. Antes de alterar um arquivo compartilhado, mostre o que vai mudar e espere o OK.
-- **O canon é para a equipe ler.** Valor, contrato, salário e comentário sobre pessoas não entram nele: se a pessoa pedir para anotar, grave em `memoria/privado/` e avise onde ficou.
+- **O canon é para a equipe ler.** Valor, contrato, salário e comentário sobre pessoas não entram nele: se a pessoa pedir para anotar, grave em `memoria/privado/` e avise onde ficou. Use as palavras dela, sem completar moeda, data ou detalhe que ela não disse. Não aponte nota privada no `MEMORY.md`: quando precisar, procure em `memoria/privado/`.
 - Um assunto por conversa. Se a pessoa trocar de cliente no meio, ofereça documentar e abrir uma conversa nova.
 
 ## Antes de produzir
