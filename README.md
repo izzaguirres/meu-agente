@@ -6,9 +6,11 @@ Funciona no Claude Code (inclusive no aplicativo, sem terminal), no Codex e no G
 
 ## Começar em 3 passos
 
-1. **Baixa a pasta.** Botão verde **Code › Download ZIP**. Descompacta e põe num lugar fixo, como `Documentos/meu-agente`. Evita pasta que sincroniza na nuvem.
-2. **Abre no Claude.** No aplicativo do Claude, entra na aba **Code** (o ícone `</>`), escolhe a pasta `meu-agente` e abre uma conversa nova.
+1. **Descompacta a pasta.** Recebeu o ZIP? Dois cliques nele. (No GitHub: botão verde **Code › Download ZIP**.) Põe a pasta `meu-agente` num lugar fixo, fora da Mesa e fora de pasta que sincroniza com a nuvem (iCloud, Drive, OneDrive). A tua pasta de usuário, a da casinha no Finder, serve.
+2. **Abre no Claude.** No aplicativo do Claude, entra na aba **Code** (o ícone `</>`), escolhe a pasta `meu-agente` e abre uma conversa nova. Se o aplicativo perguntar se confia na pasta, confirma.
 3. **Diz "oi".** Ele vai perguntar como quer ser chamado, quem tu é e como tu trabalha. Em uns cinco minutos, nasceu.
+
+Ele cria e edita arquivos dentro da pasta dele sem pedir licença a cada um. Apagar, enviar e publicar continuam pedindo.
 
 > Baixa o ZIP em vez de clonar. Numa pasta clonada com Git, o aplicativo pode abrir a conversa numa cópia isolada, e a memória não vai junto.
 

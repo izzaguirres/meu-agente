@@ -1,6 +1,7 @@
 {
   "autoMemoryEnabled": false,
   "permissions": {
+    "defaultMode": "acceptEdits",
     "ask": [
       "Bash(git push:*)",
       "Bash(rm:*)"
